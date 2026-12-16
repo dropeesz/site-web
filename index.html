@@ -14,15 +14,17 @@
     rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="style.css" rel="stylesheet" />
+  <link href="home.css" rel="stylesheet" />
+  <link href="language.css" rel="stylesheet" />
 </head>
 
-<body>
+<body class="home-page">
 
   <!-- NAV (Bootstrap) -->
   <nav class="navbar navbar-expand-lg fixed-top"
     style="background:rgba(13,13,15,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.07);">
     <div class="container-fluid px-4 px-lg-5">
-      <a class="navbar-brand" href="#hero" aria-label="PedroCodes, início">
+      <a class="navbar-brand" href="index.html" aria-label="PedroCodes, início">
         <img src="images/brand/pedrocodes-logo.png" alt="PedroCodes" />
       </a>
       <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
@@ -31,75 +33,66 @@
       </button>
       <div class="collapse navbar-collapse" id="navMain">
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
-          <li class="nav-item"><a class="nav-link" href="#sobre"
-              style="color:#94A3B8;font-size:.875rem;font-weight:500;">Sobre</a></li>
-          <li class="nav-item"><a class="nav-link" href="#tech"
-              style="color:#94A3B8;font-size:.875rem;font-weight:500;">Tech</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projetos"
-              style="color:#94A3B8;font-size:.875rem;font-weight:500;">Projetos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#certs"
-              style="color:#94A3B8;font-size:.875rem;font-weight:500;">Certs</a></li>
-          <li class="nav-item"><a class="nav-link" href="#servicos"
-              style="color:#94A3B8;font-size:.875rem;font-weight:500;">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="social-media.html">Social Media</a></li>
+          <li class="nav-item"><a class="nav-link" href="design.html">Design</a></li>
+          <li class="nav-item"><a class="nav-link" href="sites-sistemas.html">Sites & Sistemas</a></li>
           <li class="nav-item ms-lg-2">
             <a class="nav-link px-3 py-1 rounded-pill" href="#contato"
               style="background:linear-gradient(135deg,#3B82F6,#8B5CF6);color:#fff !important;font-size:.875rem;font-weight:600;">
               Contato
             </a>
           </li>
+          <li class="nav-item language-switch"><div class="language-control" role="group" aria-label="Escolha o idioma"><button type="button" data-locale="pt" aria-label="Português" aria-pressed="true" class="active">PT</button><button type="button" data-locale="en" aria-label="English" aria-pressed="false">EN</button><button type="button" data-locale="es" aria-label="Español" aria-pressed="false">ES</button></div></li>
         </ul>
       </div>
     </div>
   </nav>
 
   <!-- HERO -->
-  <section id="hero">
+  <section id="hero" class="home-hero">
     <div class="hero-grid-bg"></div>
     <div class="hero-glow"></div>
-
-    <div class="hero-tag"> Rio de Janeiro, Brasil</div>
-
-    <h1 class="hero-name">
-      Pedro<br><span>Henrique.</span>
-    </h1>
-    <p class="hero-role">Software Developer · Full Stack em formação</p>
-
-    <div class="terminal">
-      <div class="terminal-bar">
-        <div class="dot dot-r"></div>
-        <div class="dot dot-y"></div>
-        <div class="dot dot-g"></div>
+    <div class="home-hero-copy">
+      <div class="hero-tag"><span class="home-live-dot"></span> Rio de Janeiro, Brasil</div>
+      <p class="home-overline">Portfólio pessoal <span>·</span> tecnologia & criação</p>
+      <h1 class="hero-name">Pedro<br><span>Henrique.</span></h1>
+      <p class="hero-role">Software Developer <span>·</span> Full Stack em formação</p>
+      <p class="home-intro">Transformo ideias em experiências digitais — da primeira interface ao sistema por trás dela.</p>
+      <div class="hero-btns">
+        <a href="#projetos" class="btn btn-primary">Explorar projetos <span>↘</span></a>
+        <a href="#orcamentos" class="btn btn-ghost">Ver serviços e valores <span>↗</span></a>
+        <a href="https://github.com/dropeesz" target="_blank" rel="noopener noreferrer" class="home-github-link">GitHub <span>↗</span></a>
       </div>
-      <div class="terminal-line"><span class="prompt">→</span> <span class="cmd">whoami</span></div>
-      <div class="terminal-line">&nbsp;&nbsp;<span class="val">Pedro Henrique</span> <span style="color:var(--muted)">//
-          dev junior</span></div>
-      <div class="terminal-line" style="margin-top:.5rem"><span class="prompt">→</span> <span class="cmd">skills</span>
-      </div>
-      <div class="terminal-line">&nbsp;&nbsp;[ <span class="str">"Java"</span>, <span class="str">"Spring Boot"</span>,
-        <span class="str">"JavaScript"</span>,
-      </div>
-      <div class="terminal-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"PHP"</span>, <span
-          class="str">"MySQL"</span>, <span class="str">"HTML/CSS"</span> ]</div>
-      <div class="terminal-line" style="margin-top:.5rem"><span class="prompt">→</span> <span class="cmd">focus</span>
-      </div>
-      <div class="terminal-line">&nbsp;&nbsp;<span class="val">Full Stack</span> + <span class="val">Banco de
-          Dados</span> <span class="cursor"></span></div>
+      <a class="home-scroll-cue" href="#sobre"><span class="home-scroll-line"></span> role para conhecer</a>
     </div>
-
-    <div class="hero-btns">
-      <a href="#projetos" class="btn btn-primary">Ver projetos ↓</a>
-      <a href="https://github.com/dropeesz" target="_blank" class="btn btn-ghost">
-        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
-          <path
-            d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.48.99.1-.78.41-1.3.75-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.11-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5z" />
-        </svg>
-        GitHub
-      </a>
+    <div class="home-hero-art" aria-label="Resumo das tecnologias e projetos de Pedro">
+      <div class="home-art-orbit home-art-orbit-one"></div><div class="home-art-orbit home-art-orbit-two"></div>
+      <div class="home-art-index">PH <span>·</span> 2026</div>
+      <div class="home-code-window">
+        <div class="home-code-top"><span class="home-code-dots"><i></i><i></i><i></i></span><span>pedro.dev / profile</span><span class="home-code-status">ONLINE</span></div>
+        <div class="home-code-content">
+          <div class="home-code-line"><span class="home-line-no">01</span><span class="home-code-pink">const</span> <span class="home-code-white">developer</span> = {</div>
+          <div class="home-code-line indent"><span class="home-line-no">02</span><span class="home-code-muted">name:</span> <span class="home-code-green">'Pedro Henrique'</span>,</div>
+          <div class="home-code-line indent"><span class="home-line-no">03</span><span class="home-code-muted">focus:</span> <span class="home-code-green">'Full Stack'</span>,</div>
+          <div class="home-code-line indent"><span class="home-line-no">04</span><span class="home-code-muted">stack:</span> [</div>
+          <div class="home-code-line indent double"><span class="home-line-no">05</span><span class="home-code-green">'Java'</span>, <span class="home-code-green">'JavaScript'</span>,</div>
+          <div class="home-code-line indent double"><span class="home-line-no">06</span><span class="home-code-green">'MySQL'</span>, <span class="home-code-green">'Web'</span></div>
+          <div class="home-code-line indent"><span class="home-line-no">07</span>],</div>
+          <div class="home-code-line indent"><span class="home-line-no">08</span><span class="home-code-muted">status:</span> <span class="home-code-green">'building'</span><span class="home-cursor"></span></div>
+          <div class="home-code-line"><span class="home-line-no">09</span>};</div>
+        </div>
+        <div class="home-code-footer"><span><i></i> Sempre aprendendo</span><span>BR · 22°54′S</span></div>
+      </div>
+      <div class="home-float-card home-float-top"><span class="home-float-symbol">✳</span><span><strong>Ideia → produto</strong><small>construindo soluções</small></span></div>
+      <div class="home-float-card home-float-bottom"><span class="home-float-symbol">↗</span><span><strong>Em evolução</strong><small>um commit por vez</small></span></div>
+      <div class="home-art-caption"><span>01 / 04</span> DESENVOLVIMENTO · DESIGN · DIGITAL</div>
     </div>
+    <div class="home-hero-bottom"><span>PORTFÓLIO 2026</span><span>DESLIZE PARA EXPLORAR <b>↓</b></span></div>
   </section>
 
   <!-- SOBRE -->
-  <section id="sobre">
+  <section id="sobre" class="home-section home-section-about">
     <div class="sobre-grid">
       <div class="sobre-avatar">
         <div style="position:relative; display:inline-block;">
@@ -132,7 +125,7 @@
   </section>
 
   <!-- TECH -->
-  <section id="tech">
+  <section id="tech" class="home-section home-section-tech">
     <div class="section-label">// tecnologias</div>
     <h2 class="section-title">Stack & Ferramentas</h2>
     <p class="section-sub">As tecnologias que uso no dia a dia e que estou aprofundando continuamente.</p>
@@ -189,13 +182,14 @@
   </section>
 
   <!-- PROJETOS -->
-  <section id="projetos">
+  <section id="projetos" class="home-section home-section-projects">
     <div class="section-label">// projetos</div>
     <h2 class="section-title">O que eu construí</h2>
     <p class="section-sub">Projetos práticos que desenvolvi para aprender e aplicar minhas habilidades.</p>
     <div class="projects-grid">
 
       <div class="project-card">
+        <img class="project-image" src="images/projects/biblioteca.png" alt="Prévia visual do Sistema de Biblioteca" loading="lazy" />
         <span class="project-lang">Java · Spring Boot</span>
         <h3 class="project-title"> Sistema de Biblioteca</h3>
         <p class="project-desc">Aplicação desktop com API REST integrada. Gerenciamento completo de livros e empréstimos
@@ -210,6 +204,7 @@
       </div>
 
       <div class="project-card">
+        <img class="project-image" src="images/projects/sistema-cadastros.png" alt="Prévia visual do Sistema de Cadastro" loading="lazy" />
         <span class="project-lang">PHP · MySQL</span>
         <h3 class="project-title"> Sistema de Cadastro</h3>
         <p class="project-desc">Aplicação web com cadastro de usuários, exportação de dados, interface responsiva e
@@ -237,6 +232,7 @@
       </div>
 
       <div class="project-card">
+        <img class="project-image" src="images/projects/coolmeia.png" alt="Prévia do site institucional Coolmeia" loading="lazy" />
         <span class="project-lang">WordPress · Elementor</span>
         <h3 class="project-title"> Coolmeia Website</h3>
         <p class="project-desc">Um dos meus primeiros projetos profissionais. Site institucional moderno e responsivo
@@ -275,6 +271,7 @@
         <a href="https://github.com/dropeesz/sql_project" target="_blank" class="project-link">Ver repositório →</a>
       </div>
       <div class="project-card">
+        <img class="project-image" src="images/projects/teclava.png" alt="Prévia do site Teclava" loading="lazy" />
         <span class="project-lang">HTML · CSS · JS</span>
         <h3 class="project-title"> Teclava — Assistência Técnica</h3>
         <p class="project-desc">Site institucional para assistência técnica especializada em lava e secas Samsung
@@ -289,6 +286,7 @@
       </div>
 
       <div class="project-card">
+        <img class="project-image" src="images/projects/sistema-ead.png" alt="Prévia do Sistema EAD para acompanhamento de atividades" loading="lazy" />
         <span class="project-lang">PHP · MySQL</span>
         <h3 class="project-title"> Sistema EAD — Lembrete de Atividades</h3>
         <p class="project-desc">Sistema web para estudantes EAD organizarem atividades acadêmicas,
@@ -307,7 +305,7 @@
   </section>
 
   <!-- CERTS -->
-  <section id="certs">
+  <section id="certs" class="home-section home-section-certs">
     <div class="section-label">// formação e cursos</div>
     <h2 class="section-title">Cursos & Certificados</h2>
     <p class="section-sub">Minha formação e os cursos e oficinas que venho concluindo.</p>
@@ -317,7 +315,7 @@
   </section>
 
   <!-- SERVIÇOS -->
-  <section id="servicos">
+  <section id="servicos" class="home-section home-section-services">
     <div class="section-label">// serviços</div>
     <h2 class="section-title">O que eu posso fazer por você</h2>
     <p class="section-sub">Além de código, ofereço soluções completas que vão do digital visual até sistemas que
@@ -459,17 +457,22 @@
     </div>
 
     <!-- CTA -->
-    <div class="servicos-cta">
+    <div class="servicos-cta" id="orcamentos">
       <h3>Tem um projeto em mente? </h3>
       <p>Se você precisa de um sistema, site, presença digital ou tudo isso junto — vamos conversar sobre o que faz
         sentido para o seu negócio.</p>
-      <a href="https://api.whatsapp.com/send/?phone=5521979787229&text=Olá+Pedro,+vi+seu+portfólio+e+gostaria+de+conversar+sobre+um+projeto!"
-        target="_blank" class="btn btn-primary"> Falar no WhatsApp</a>
+      <div class="quote-shortcuts">
+        <a class="quote-shortcut" href="social-media.html"><span class="quote-shortcut-icon">01</span><span><strong>Social Media</strong><small>Planos mensais</small></span><b>↗</b></a>
+        <a class="quote-shortcut" href="design.html"><span class="quote-shortcut-icon">02</span><span><strong>Design</strong><small>Artes e identidade visual</small></span><b>↗</b></a>
+        <a class="quote-shortcut" href="sites-sistemas.html"><span class="quote-shortcut-icon">03</span><span><strong>Sites & Sistemas</strong><small>Projetos sob medida</small></span><b>↗</b></a>
+      </div>
+      <a href="https://api.whatsapp.com/send/?phone=5521979787229&text=Ol%C3%A1%20Pedro%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto!"
+        target="_blank" rel="noopener noreferrer" class="btn btn-primary">Falar no WhatsApp</a>
     </div>
   </section>
 
   <!-- CONTATO -->
-  <section id="contato">
+  <section id="contato" class="home-section home-section-contact">
     <div class="section-label">// contato</div>
     <h2 class="section-title">Vamos conversar?</h2>
     <p class="section-sub">Aberto a oportunidades, projetos freelance e colaborações. Escolha o canal que preferir!</p>
@@ -503,6 +506,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
+  <script src="home.js"></script>
+  <script src="language.js"></script>
 </body>
 
 </html>

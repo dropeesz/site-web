@@ -1,13 +1,13 @@
 // Animações discretas ao entrar na tela, respeitando a preferência por movimento reduzido.
 const animatedItems = document.querySelectorAll(
-  '.section-label, .section-title, .section-sub, .sobre-grid, .tech-card, .project-card, .cert-card, .servicos-intro, .servico-card, .servicos-cta, .contact-btn'
+  '.section-label, .section-title, .section-sub, .sobre-grid, .tech-card, .project-card, .cert-card, .servicos-intro, .servico-card, .servicos-cta, .contact-btn, .quote-kicker, .quote-eyebrow, .quote-title, .quote-lead, .quote-scroll, .price-card, .process-steps > div'
 );
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reduceMotion && 'IntersectionObserver' in window) {
   animatedItems.forEach((item, index) => {
     item.classList.add('reveal');
-    if (item.matches('.tech-card, .project-card, .cert-card, .servico-card, .contact-btn')) {
+    if (item.matches('.tech-card, .project-card, .cert-card, .servico-card, .contact-btn, .price-card, .process-steps > div')) {
       item.classList.add(`reveal-delay-${(index % 3) + 1}`);
     }
   });

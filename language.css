@@ -1,0 +1,8 @@
+.language-switch { display:flex; align-items:center; margin-left:.55rem; }
+.language-control { display:flex; gap:2px; padding:3px; border:1px solid rgba(255,255,255,.12); border-radius:999px; background:rgba(255,255,255,.035); }
+.language-control button { min-width:34px; padding:.34rem .48rem; border:0; border-radius:999px; background:transparent; color:var(--muted); font:600 .58rem 'DM Mono','JetBrains Mono',monospace; cursor:pointer; transition:color .2s,background .2s,transform .2s; }
+.language-control button:hover { color:var(--text); transform:translateY(-1px); }
+.language-control button.active { background:var(--blue); color:#fff; }
+.language-control button:focus-visible { outline:2px solid var(--text); outline-offset:2px; }
+@media(max-width:991px) { .language-switch { margin:.55rem 0 0; }.language-control { width:fit-content; } }
+@media(prefers-reduced-motion:reduce) { .language-control button { transition:none; } }
