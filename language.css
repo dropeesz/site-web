@@ -4,5 +4,8 @@
 .language-control button:hover { color:var(--text); transform:translateY(-1px); }
 .language-control button.active { background:var(--blue); color:#fff; }
 .language-control button:focus-visible { outline:2px solid var(--text); outline-offset:2px; }
+.quote-page .price-value { align-items:flex-start; flex-direction:column; gap:.3rem; }
+.quote-page .price-value strong { font-size:clamp(.9rem,1.2vw,1.08rem); letter-spacing:-.025em; }
+.quote-page .price-value span { font-size:.65rem; }
 @media(max-width:991px) { .language-switch { margin:.55rem 0 0; }.language-control { width:fit-content; } }
 @media(prefers-reduced-motion:reduce) { .language-control button { transition:none; } }
